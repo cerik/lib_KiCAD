@@ -1,0 +1,65 @@
+(footprint "MH_M2_Slot_3p6x2p2_45"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "M2 mounting slot 3.6 x 2.2 mm NPTH (obround); place at 45 deg if the slot must run diagonally")
+	(tags "mounting hole slot M2 NPTH")
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "MH**"
+		(at 0 -1.8 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b0c0f0e-3f4a-4a43-9c39-5c0f2e5f4a11")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "M2"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a51c0d4-0d3d-4ac6-9c6d-2b9d0d3a7f22")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c0f7f0c5-1f61-4e4b-8b57-6f5a1f5d0b33")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d0a2c1b-6d24-4bd1-b1a1-77a1d5d6c444")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(pad "" np_thru_hole oval
+		(at 0 0)
+		(size 3.6 2.2)
+		(drill oval 3.6 2.2)
+		(layers "*.Cu" "*.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "df47d9b8-69fb-42fc-9b3b-772bcfbe98ac")
+	)
+	(embedded_fonts no)
+)

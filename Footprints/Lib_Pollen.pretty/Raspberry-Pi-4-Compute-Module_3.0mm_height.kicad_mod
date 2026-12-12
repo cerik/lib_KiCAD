@@ -1607,7 +1607,7 @@
 			(xyz -90 -0 -0)
 		)
 	)
-	(model "${KIPRJMOD}/docs/CM4 -Light.step"
+	(model "${KICAD_USER_3DMOD}/raps_CM4 -Light.step"
 		(offset
 			(xyz 52.5 -3.5 3.5)
 		)
