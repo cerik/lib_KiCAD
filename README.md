@@ -79,12 +79,24 @@ To use this library from a project **outside** this repository, also add
 - Footprints and symbols must be in current (KiCad 8+) format; legacy files are
   upgraded with `kicad-cli fp upgrade` / `kicad-cli sym upgrade`.
 
+## Deprecated footprints (kept for the older boards)
+
+These EasyEDA-derived connectors are still referenced by `MD-HUB-01`. They are
+**not** datasheet accurate (PH drill Ø1.00 vs JST's Ø0.7 <sup>+0.1/0</sup>, no F.Fab body,
+courtyard smaller than the real housing) and have no 3D model. New designs must use
+KiCad's `Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical` /
+`JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical` instead - see `Spec/ePH.pdf`, `Spec/eEH.pdf`
+and the 2026-12-13 entry of `docs/CHANGELOG.md`.
+
+| Part | Status |
+|---|---|
+| `MD_HUB:CONN-TH_B3B-EH-A-LF-SN` | deprecated, superseded by `Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical` |
+| `MD_HUB:CONN-TH_B3B-PH-K-S` | deprecated, superseded by `Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical` |
+
 ## Known 3D gaps
 
 | Part | Missing file |
 |---|---|
-| `MD_HUB:CONN-TH_B3B-EH-A-LF-SN` | `${KICAD_USER_3DMOD}/MD_HUB/CONN-TH_B3B-EH-A-LF-SN.step` |
-| `MD_HUB:CONN-TH_B3B-PH-K-S` | `${KICAD_USER_3DMOD}/MD_HUB/CONN-TH_B3B-PH-K-S.step` |
 | `MD-HAT-01` Y1 `Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm` | `${KICAD9_3DMODEL_DIR}/Oscillator.3dshapes/...` (model was dropped by KiCad 10) |
 
 Drop the STEP file into the matching folder and the reference resolves without
