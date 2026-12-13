@@ -117,10 +117,25 @@ re-pointed:
   this model; the footprint now uses the identical-size
   `Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm.step` (2.5 x 2.0 mm, 4 pads).
 
-## Unused but valid
+## AMP2.0 (A2007) connectors
 
-`MD_CONN:AMP2.0-3P_Horizontal` / `_Vertical` have no 3D model and no board uses
-them yet - they are kept as the 2.0 mm-pitch alternative for future boards.
+`MD_CONN:AMP2.0-3P_Vertical` and `_Horizontal` are the 2.0 mm-pitch servo
+connector family used by `MD-BATT-01` (J4) and `MD-HUB-IMU-01` (J1).
+
+| Part | Body | 3D |
+|---|---|---|
+| `AMP2.0-3P_Vertical` | rebuilt 2026-12-13: 3 pads 0.75 mm drill, body 4.5 x 7.9 mm (1.7 mm from the pad row to the locking side, per JST PH B3B), silk + F.Fab + courtyard | `JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical.step`, `rotate 270` |
+| `AMP2.0-3P_Horizontal` | 3 pads, body 8.0 x 4.5 mm (idealised) | none - the JST `S3B-PH-K` model is 7.6 mm deep and would not match this outline |
+
+`MD_BATT:CONN-TH_A2007WR-3P` is the right-angle variant actually fitted on
+`MD-HUB-IMU-01` until 2026-12-13; it maps to
+`JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal.step` with `offset (2,0,0)` and
+`rotate 180`.
+
+> Note: a footprint's 3D model does **not** appear when the part is marked DNP
+> (do not populate) - KiCad skips DNP parts in the 3D viewer and in
+> `kicad-cli pcb render`. Clear the DNP flag temporarily when checking
+> mechanical clearance.
 `Footprints/Lib_Pollen.pretty` carries the upstream Pollen library (110 parts);
 only the three logo footprints are used by `MD-HAT-01`, the rest is kept for
 reuse. `LCSC_parts/easyeda2kicad.pretty` has 42 parts, 3 in use.
