@@ -1,0 +1,86 @@
+(footprint "MH_M2_2p3_NPTH"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "M2 clearance hole 2.3 mm NPTH, no copper (matches the 集成主控.DXF mounting circles R1.15)")
+	(tags "mounting hole NPTH M2")
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "MH**"
+		(at 0 -2.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a1f3c10-2b4d-4e77-9c51-6a3b5d7e9f01")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "M2"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a1f3c10-2b4d-4e77-9c51-6a3b5d7e9f02")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a1f3c10-2b4d-4e77-9c51-6a3b5d7e9f03")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a1f3c10-2b4d-4e77-9c51-6a3b5d7e9f04")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.15 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8a1f3c10-2b4d-4e77-9c51-6a3b5d7e9f05")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.15 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8a1f3c10-2b4d-4e77-9c51-6a3b5d7e9f06")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 2.3 2.3)
+		(drill 2.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8a1f3c10-2b4d-4e77-9c51-6a3b5d7e9f07")
+	)
+	(embedded_fonts no)
+)
