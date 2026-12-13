@@ -83,14 +83,22 @@ To use this library from a project **outside** this repository, also add
 
 | Part | Missing file |
 |---|---|
-| `MD_HUB:CAP-TH_BD8.0-P3.50-D0.5-FD` | `${KICAD_USER_3DMOD}/MD_HUB/CAP-TH_BD8.0-P3.50-D0.5-FD.step` |
 | `MD_HUB:CONN-TH_B3B-EH-A-LF-SN` | `${KICAD_USER_3DMOD}/MD_HUB/CONN-TH_B3B-EH-A-LF-SN.step` |
 | `MD_HUB:CONN-TH_B3B-PH-K-S` | `${KICAD_USER_3DMOD}/MD_HUB/CONN-TH_B3B-PH-K-S.step` |
-| `MD-IMU-01` U1 `QFN-28_4x4mm_P0.5mm` | `${KICAD_USER_3DMOD}/QFN-28_4x4mm_P0.5mm.step` |
 | `MD-HAT-01` Y1 `Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm` | `${KICAD9_3DMODEL_DIR}/Oscillator.3dshapes/...` (model was dropped by KiCad 10) |
 
 Drop the STEP file into the matching folder and the reference resolves without
 touching any footprint.
+
+Two former gaps are closed (2026-12-13):
+
+- `QFN-28_4x4mm_P0.5mm` - KiCad ships no model for this package, so
+  `3d_models/QFN-28_4x4mm_P0.5mm.step` is now generated here (body 4 x 4 x 0.85,
+  28 leads 0.875 x 0.25 on 0.5 mm pitch, pin-1 marker).
+- `MD_HUB:CAP-TH_BD8.0-P3.50-D0.5-FD` - the footprint now points at the official
+  `${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step`
+  with `offset xyz -1.75 0 0` (the official model is built around its own pad 1,
+  this footprint is centred between the two pads).
 
 ## Other known gaps
 

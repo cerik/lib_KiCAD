@@ -353,15 +353,15 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/MD_HUB/CAP-TH_BD8.0-P3.50-D0.5-FD.step"
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step"
 		(offset
-			(xyz -0 -0 -5)
+			(xyz -1.75 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -90)
+			(xyz 0 0 0)
 		)
 	)
 )
