@@ -140,9 +140,4 @@
   (pad "64" smd roundrect (at -3.75 -4.4375) (size 0.25 0.875) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25) (tstamp f295c5df-9648-4f50-9a65-abc29b546c4c))
   (pad "65" smd rect (at 0 0) (size 6 6) (property pad_prop_heatsink) (layers "F.Cu" "F.Mask")
     (zone_connect 2) (tstamp e10792ba-4b93-4419-8e5b-b9ddfbac38d2))
-  (model "${KICAD7_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-64-1EP_9x9mm_P0.5mm_EP4.1x4.1mm.step"
-    (offset (xyz 0 0 0))
-    (scale (xyz 1 1 1))
-    (rotate (xyz 0 0 0))
-  )
 )

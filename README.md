@@ -79,38 +79,51 @@ To use this library from a project **outside** this repository, also add
 - Footprints and symbols must be in current (KiCad 8+) format; legacy files are
   upgraded with `kicad-cli fp upgrade` / `kicad-cli sym upgrade`.
 
-## Deprecated footprints (kept for the older boards)
+## Removed 2026-12-13 (dead / bogus parts)
 
-These EasyEDA-derived connectors are still referenced by `MD-HUB-01`. They are
-**not** datasheet accurate (PH drill Ø1.00 vs JST's Ø0.7 <sup>+0.1/0</sup>, no F.Fab body,
-courtyard smaller than the real housing) and have no 3D model. New designs must use
-KiCad's `Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical` /
-`JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical` instead - see `Spec/ePH.pdf`, `Spec/eEH.pdf`
-and the 2026-12-13 entry of `docs/CHANGELOG.md`.
+Cleaned after auditing every footprint against `Spec/ePH.pdf` / `Spec/eEH.pdf`
+and against the 3D files that actually exist:
 
-| Part | Status |
+| Removed | Why |
 |---|---|
-| `MD_HUB:CONN-TH_B3B-EH-A-LF-SN` | deprecated, superseded by `Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical` |
-| `MD_HUB:CONN-TH_B3B-PH-K-S` | deprecated, superseded by `Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical` |
+| `MD_HUB:CONN-TH_B3B-EH-A-LF-SN` | superseded by `Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical`; 0 boards referenced it; its 3D model never existed |
+| `MD_HUB:CONN-TH_B3B-PH-K-S` | same, replaced by `Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical` |
+| `MD_CONN:MH_M2_Slot_8x3_45` | superseded by `MH_M2_2p3_NPTH`, unused |
+| `MD_CONN:MH_M2_2.2_NPTH` | superseded by `MH_M2_2p3_NPTH`, unused |
 
-## Known 3D gaps
+17 dangling `(model ...)` blocks were also stripped (all in `Lib_Pollen.pretty`
+plus `MD_CONN:HAT_J4_2x20_SMD_no_NPTH`): they pointed at `.wrl`/`.step` files
+that never shipped, so the 3D viewer silently rendered nothing. Two EasyEDA
+footprints were re-pointed to the `.step` files that do exist instead of being
+stripped.
 
-| Part | Missing file |
-|---|---|
-| `MD-HAT-01` Y1 `Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm` | `${KICAD9_3DMODEL_DIR}/Oscillator.3dshapes/...` (model was dropped by KiCad 10) |
+Result: **every `(model ...)` in this library now resolves** (127 references,
+0 missing). 41 footprints have no 3D model on purpose - mounting holes, test
+pads, solder pads and silkscreen logos.
 
-Drop the STEP file into the matching folder and the reference resolves without
-touching any footprint.
+## 3D model status
 
-Two former gaps are closed (2026-12-13):
+All references resolve as of 2026-12-13. Models that had to be created or
+re-pointed:
 
 - `QFN-28_4x4mm_P0.5mm` - KiCad ships no model for this package, so
-  `3d_models/QFN-28_4x4mm_P0.5mm.step` is now generated here (body 4 x 4 x 0.85,
+  `3d_models/QFN-28_4x4mm_P0.5mm.step` is generated here (body 4 x 4 x 0.85,
   28 leads 0.875 x 0.25 on 0.5 mm pitch, pin-1 marker).
-- `MD_HUB:CAP-TH_BD8.0-P3.50-D0.5-FD` - the footprint now points at the official
+- `MD_HUB:CAP-TH_BD8.0-P3.50-D0.5-FD` - points at
   `${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step`
   with `offset xyz -1.75 0 0` (the official model is built around its own pad 1,
   this footprint is centred between the two pads).
+- `MD-HAT-01` Y1 `Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm` - KiCad 10 dropped
+  this model; the footprint now uses the identical-size
+  `Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm.step` (2.5 x 2.0 mm, 4 pads).
+
+## Unused but valid
+
+`MD_CONN:AMP2.0-3P_Horizontal` / `_Vertical` have no 3D model and no board uses
+them yet - they are kept as the 2.0 mm-pitch alternative for future boards.
+`Footprints/Lib_Pollen.pretty` carries the upstream Pollen library (110 parts);
+only the three logo footprints are used by `MD-HAT-01`, the rest is kept for
+reuse. `LCSC_parts/easyeda2kicad.pretty` has 42 parts, 3 in use.
 
 ## Other known gaps
 

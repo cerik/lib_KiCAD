@@ -733,15 +733,4 @@
 			(xyz -90 -0 -90)
 		)
 	)
-	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/HDR-TH_40P-P2.54-F-LI-2X20P.step"
-		(offset
-			(xyz 0 0 -1.65)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 180 -0 90)
-		)
-	)
 )

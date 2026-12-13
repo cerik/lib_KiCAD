@@ -24,9 +24,15 @@
 	(fp_line (start -0.32 0.42) (end 0.33 0.42) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 0.33 0.42) (end 0.33 -0.43) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 0.33 -0.43) (end -0.32 -0.43) (layer F.CrtYd) (width 0.05))
-	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/FILTER-SMD_4P-L0.8-W0.6-H0.5-TL_DLP0NSC280HL2L.wrl"
-		(offset (xyz 0.000 0.000 0.000))
-		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 90))
-	)
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/FILTER-SMD_4P-L0.8-W0.6-H0.5-TL_DLP0NSC280HL2L.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 )

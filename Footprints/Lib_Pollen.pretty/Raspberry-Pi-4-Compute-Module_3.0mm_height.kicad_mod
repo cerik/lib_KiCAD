@@ -1585,28 +1585,6 @@
 		(uuid "c08e45a8-6e40-4d6d-98a8-83845049adb5")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/DF40HC(3.0)-100DS-0.4V.stp"
-		(offset
-			(xyz -0.46 21.38 1.5)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
-	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/DF40HC(3.0)-100DS-0.4V.stp"
-		(offset
-			(xyz 33.54 21.38 1.5)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
 	(model "${KICAD_USER_3DMOD}/raps_CM4 -Light.step"
 		(offset
 			(xyz 52.5 -3.5 3.5)

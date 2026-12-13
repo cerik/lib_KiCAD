@@ -83,9 +83,4 @@
     (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab") (tstamp b9486c50-dd58-4eb3-b3d7-57cca8b491bd))
   (pad "1" smd roundrect (at -2.7 0) (size 3.5 1.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15625) (tstamp 1f8f5016-2d95-41e4-bab5-9bababdd56c4))
   (pad "2" smd roundrect (at 2.7 0) (size 3.5 1.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15625) (tstamp 7fb28d3d-e2f6-4fc2-99fe-bf3b4226934f))
-  (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.wrl"
-    (offset (xyz 0 0 0))
-    (scale (xyz 1 1 1))
-    (rotate (xyz 0 0 0))
-  )
 )

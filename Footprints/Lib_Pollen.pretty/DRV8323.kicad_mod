@@ -986,15 +986,4 @@
 		(uuid "d851f7b3-9f4d-4f47-90e8-60b7f71ee99d")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/VQFN-48_L7.0-W7.0-P0.50-TL-EP5.1.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

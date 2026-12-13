@@ -97,9 +97,4 @@
   (pad "28" smd roundrect (at -1.5 -2.375) (size 0.25 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25) (tstamp a24bf583-2afc-4265-874b-783fec19e37a))
   (pad "29" smd rect (at 0 0) (size 3.1 3.1) (property pad_prop_heatsink) (layers "F.Cu" "F.Mask")
     (zone_connect 2) (tstamp a92e1b56-b461-48ad-8136-2c96a05923df))
-  (model "${KICAD7_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.step"
-    (offset (xyz 0 0 0))
-    (scale (xyz 1 1 1))
-    (rotate (xyz 0 0 0))
-  )
 )

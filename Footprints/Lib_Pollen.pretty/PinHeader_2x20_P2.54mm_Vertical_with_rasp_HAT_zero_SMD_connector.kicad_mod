@@ -1734,17 +1734,6 @@
 		(uuid "0f4fa069-d6d6-46d8-925d-e5b3c26b523d")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/HDR-SMD_40P-P2.54-V-F-R2-C20-S6.6_FH-00339.step"
-		(offset
-			(xyz 0 -0 0.4)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 90)
-		)
-	)
 	(model "${KICAD_USER_3DMOD}/rasp_pi_zero_2_W_with_40_pin_male_connector v4.step"
 		(offset
 			(xyz 11.5 0 7.4)

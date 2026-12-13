@@ -128,9 +128,4 @@
   (pad "98" smd roundrect (at -5 -7.68 90) (size 1.56 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.04) (tstamp 7167e0fb-15b0-446d-969c-ecf63e50097d))
   (pad "99" smd roundrect (at -5.5 -7.68 90) (size 1.56 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.04) (tstamp c25b90aa-c787-46a1-8b80-e5b9fd45039a))
   (pad "100" smd roundrect (at -6 -7.68 90) (size 1.56 0.28) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.04) (tstamp 1cd08355-701e-4fba-886f-d48517dcccf5))
-  (model "${KICAD6_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-100_14x14mm_P0.5mm.step"
-    (offset (xyz 0 0 0))
-    (scale (xyz 1 1 1))
-    (rotate (xyz 0 0 0))
-  )
 )
