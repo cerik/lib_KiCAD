@@ -1,0 +1,747 @@
+(kicad_symbol_lib (version 20241209) (generator "kicad_symbol_editor") (generator_version "10.0")
+	(symbol "AMP2.0-2P_Horizontal"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "AMP2.0-2P"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "MD_CONN:AMP2.0-2P_Horizontal"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Description" "2P 2.0 mm pitch side-entry (right-angle) connector: AMP2.0 / CJT A2007WR-2P / JST PH S2B-PH-K compatible. MD-BATT J4 harness uses 1=+BATT, 2=GND."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "ki_keywords" "AMP2.0 A2007 JST PH 2.0mm connector 2P horizontal right-angle side-entry"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(symbol "AMP2.0-2P_Horizontal_0_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AMP2.0-2P_Horizontal_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "AMP2.0-2P_Vertical"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "AMP2.0-2P"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "MD_CONN:AMP2.0-2P_Vertical"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Description" "2P 2.0 mm pitch top-entry connector: AMP2.0 / CJT A2007WV-2P / JST PH B2B-PH-K compatible. MD-BATT J4 harness uses 1=+BATT, 2=GND."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "ki_keywords" "AMP2.0 A2007 JST PH 2.0mm connector 2P vertical top-entry"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(symbol "AMP2.0-2P_Vertical_0_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AMP2.0-2P_Vertical_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "CONN-TH_A2007WR-2P"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "A2007WR-2P"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "MD_BATT:CONN-TH_A2007WR-2P"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Description" "CJT A2007WR-2P right-angle 2.0 mm pitch through-hole header, MD_BATT:CONN-TH_A2007WR-2P land pattern. 1=+BATT, 2=GND."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "ki_keywords" "AMP2.0 CJT A2007 A2007WR 2.0mm connector 2P right-angle through-hole TH"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(symbol "CONN-TH_A2007WR-2P_0_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "CONN-TH_A2007WR-2P_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "EH2.5-2P_Horizontal"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "S2B-EH"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Description" "2P 2.5 mm pitch JST EH side-entry (right-angle) connector, S2B-EH; order S2B-EH(LF)(SN). Footprint is the stock KiCad Connector_JST land pattern. EH bus convention is 1=GND, 2=+BATT - MD-BATT J4 uses 1=+BATT, 2=GND, check the harness."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "ki_keywords" "JST EH S2B S2B-EH EH2.5 2.5mm connector 2P horizontal right-angle side-entry XL330"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(symbol "EH2.5-2P_Horizontal_0_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "EH2.5-2P_Horizontal_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "EH2.5-2P_Vertical"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "B2B-EH-A"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Connector_JST:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Description" "2P 2.5 mm pitch JST EH top-entry connector, B2B-EH-A; order B2B-EH-A(LF)(SN). Footprint is the stock KiCad Connector_JST land pattern. EH bus convention is 1=GND, 2=+BATT - MD-BATT J4 uses 1=+BATT, 2=GND, check the harness."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "ki_keywords" "JST EH B2B B2B-EH-A EH2.5 2.5mm connector 2P vertical top-entry XL330"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(symbol "EH2.5-2P_Vertical_0_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "EH2.5-2P_Vertical_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "1"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+				(number "2"
+					(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

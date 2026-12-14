@@ -11,6 +11,7 @@ A part is defined once, here; project folders no longer carry their own copy.
 | `Symbols/MD_BATT.kicad_sym` | MD-BATT-01 board symbols |
 | `Symbols/MD_HUB.kicad_sym` | MD-HUB-01 board symbols |
 | `Symbols/MD_IMU.kicad_sym` | `LSM6DSV16X` (MD-IMU-01) |
+| `Symbols/MD_CONN.kicad_sym` | shared connectors: `AMP2.0-2P_Horizontal` / `AMP2.0-2P_Vertical` / `CONN-TH_A2007WR-2P` / `EH2.5-2P_Horizontal` / `EH2.5-2P_Vertical` |
 | `Symbols/Library_Vendor.kicad_sym` | third-party vendor symbols (`AO4435`, `CN3302`, `HY2120`) |
 | `Footprints/Lib_Pollen.pretty` | Pollen Robotics footprints (upstream) |
 | `Footprints/MD_CONN.pretty` | Microduck connectors, test pads, mounting features |
@@ -56,6 +57,7 @@ and links the libraries with those variables.
   (lib (name "MD_IMU")(type "KiCad")(uri "${KICAD_USER_LIB}/Symbols/MD_IMU.kicad_sym")(options "")(descr "Microduck IMU symbols"))
   (lib (name "MD_BATT")(type "KiCad")(uri "${KICAD_USER_LIB}/Symbols/MD_BATT.kicad_sym")(options "")(descr "Microduck battery-board symbols"))
   (lib (name "MD_HUB")(type "KiCad")(uri "${KICAD_USER_LIB}/Symbols/MD_HUB.kicad_sym")(options "")(descr "Microduck hub symbols"))
+  (lib (name "MD_CONN")(type "KiCad")(uri "${KICAD_USER_LIB}/Symbols/MD_CONN.kicad_sym")(options "")(descr "Microduck connector symbols"))
 )
 ```
 
@@ -141,6 +143,9 @@ KiCad-official equivalent) on 2026-12-14:
 | `MD_BATT:CONN-TH_A2007WR-3P` | JST PH B3B/S3B (Spec/ePH.pdf) | pad 1.3 x 1.75, drill **0.75** (was 1.0, out of spec), pitch 2.0 |
 | `MD_CONN:AMP2.0-3P_Vertical` | JST PH B3B-PH-K-S envelope | body 4.5 x 7.9, drill 0.75, 3D = official B3B step (rotate 270) |
 | `MD_CONN:AMP2.0-3P_Horizontal` | **copy of KiCad official `JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal`** (2026-12-14) | pads 1/2/3 at x = 0/2/4, 1.2 x 1.75, drill 0.75, body extends +Y, 3D = official S3B step |
+| `MD_CONN:AMP2.0-2P_Vertical` | 3P vertical trimmed by one 2.0 mm position | pads 1/2 at (0,0)/(0,-2), 1.2 x 1.75, drill 0.75, body 4.5 x 5.9, 3D = official B2B step (rotate 270) |
+| `MD_CONN:AMP2.0-2P_Horizontal` | **copy of KiCad official `JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal`** | pads 1/2 at x = 0/2, 1.2 x 1.75, drill 0.75, body extends +Y, 3D = official S2B step |
+| `MD_BATT:CONN-TH_A2007WR-2P` | A2007WR 3P trimmed by one position (pads follow JST PH S2B) | pads 1/2 at (0,0)/(-2,0), 1.3 x 1.75, drill 0.75, 3D = S2B step (rotate 180, no offset) |
 | `MD_HUB:CAP-TH_BD8.0-P3.50-D0.5-FD` | 8 mm radial electrolytic | pitch 3.5, drill 1.0, F.Fab circle 8 mm added |
 | `MD_BATT:Fuse_2410_6125Metric` | 2410/6125 land pattern | pads 2.4 x 2.6 at 4.6 pitch (was 1.8 x 1.6, too small for 10 A) |
 | `MD_CONN:MH_M2_2p3_NPTH` | 集成主控.DXF | Ø2.3 NPTH |
@@ -169,10 +174,43 @@ connector family used by `MD-BATT-01` (J4) and `MD-HUB-IMU-01` (J1).
 `JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal.step` with `offset (2,0,0)` and
 `rotate 180`.
 
+### 2-pin variants (2026-12-14)
+
+| Part | Geometry | 3D |
+|---|---|---|
+| `AMP2.0-2P_Vertical` | 3P vertical trimmed by one 2.0 mm position: pad 1 at (0,0), pad 2 at (0,-2), body 4.5 x 5.9 mm, courtyard 5.5 x 6.9 mm | `JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical.step`, `rotate 270` |
+| `AMP2.0-2P_Horizontal` | exact copy of KiCad official `JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal` (same recipe as the 3P): pads 1/2 at x = 0/2, body 5.9 x 7.6 mm extending +Y, courtyard 6.9 x 8.6 mm | `JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal.step`, no offset |
+| `MD_BATT:CONN-TH_A2007WR-2P` | A2007WR right-angle trimmed by one position: pad 1 at (0,0), pad 2 at (-2,0), 1.3 x 1.75 oval, 0.75 mm drill, body 5.96 x 8.8 mm | `JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal.step`, `rotate 180` |
+
+All three use **1 = +BATT, 2 = GND** (the 3P parts are 1 = NC, 2 = +BATT,
+3 = GND - a 2P harness just drops the unused first position).
+`Symbols/MD_CONN.kicad_sym` carries matching 2-pin symbols whose `Footprint`
+field is already filled in, so `Add Symbol` -> search `AMP2` / `A2007` finds them.
+
 > Note: a footprint's 3D model does **not** appear when the part is marked DNP
 > (do not populate) - KiCad skips DNP parts in the 3D viewer and in
 > `kicad-cli pcb render`. Clear the DNP flag temporarily when checking
 > mechanical clearance.
+
+### 2-pin JST EH (2.5 mm)
+
+EH is a **2.5 mm** family, unrelated to AMP2.0 (2.0 mm). Its 2-pin land patterns
+are part of KiCad's stock `Connector_JST` library - the same library the boards
+already use for `JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical` (HUB CN1/3/5/7) and
+`JST_EH_S3B-EH_1x03_P2.50mm_Horizontal` (IMU J3). They are **not** copied into
+`MD_CONN.pretty`: the local `MD_HUB:CONN-TH_B3B-EH-A-LF-SN` copy was deleted on
+2026-12-13 exactly because of that duplication.
+
+| Symbol (`MD_CONN:`) | Value | Footprint | Pads |
+|---|---|---|---|
+| `EH2.5-2P_Horizontal` | `S2B-EH` | `Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal` | 1.7 x 2.0 oval, drill 1.0, pitch 2.5, 3D = official S2B step |
+| `EH2.5-2P_Vertical` | `B2B-EH-A` | `Connector_JST:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical` | 1.7 x 2.0 oval, drill 1.0, pitch 2.5, 3D = official B2B step |
+
+Search `S2B`, `B2B` or `EH` in `Add Symbol` to find them. Pin order follows the
+housing; the EH 3-pin bus convention here is 1=GND / 2=+BATT / 3=DATA, so a 2P
+EH power tap is normally 1=GND / 2=+BATT (MD-BATT J4 output is the opposite:
+1=+BATT / 2=GND).
+
 `Footprints/Lib_Pollen.pretty` carries the upstream Pollen library (110 parts);
 only the three logo footprints are used by `MD-HAT-01`, the rest is kept for
 reuse. `LCSC_parts/easyeda2kicad.pretty` has 42 parts, 3 in use.
