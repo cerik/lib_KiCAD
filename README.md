@@ -117,6 +117,19 @@ re-pointed:
   this model; the footprint now uses the identical-size
   `Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm.step` (2.5 x 2.0 mm, 4 pads).
 
+## EasyEDA conversion leftovers
+
+The `CAP-TH_BD8.0-P3.50-D0.5-FD` footprint carried four `zone` objects that the
+EasyEDA importer created from filled silk regions. They kept **absolute page
+coordinates** (x 133-142, y 99-105), but KiCad treats every graphic inside a
+footprint as **relative to the footprint origin** - so the parts were offset by
+a whole footprint position and travelled with the component while staying far
+away from it (one showed up as a stray `+` cross, another as a `)` crescent ~140 mm
+off). Removed on 2026-12-14; the footprint is now 8.25 mm wide instead of 145.8 mm.
+
+When importing footprints from EasyEDA, always check for `(zone ...)` blocks
+inside the `.kicad_mod` and delete them.
+
 ## AMP2.0 (A2007) connectors
 
 `MD_CONN:AMP2.0-3P_Vertical` and `_Horizontal` are the 2.0 mm-pitch servo
