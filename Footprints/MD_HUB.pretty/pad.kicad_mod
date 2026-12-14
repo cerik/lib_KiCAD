@@ -59,6 +59,17 @@
 	(sheetname "/")
 	(sheetfile "MD-HUB-01.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.55 -1.55)
+		(end 1.55 1.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bccf6538-2097-40e0-aa76-626bb876032c")
+	)
 	(pad "" np_thru_hole circle
 		(at 0 0)
 		(size 1 1)

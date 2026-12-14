@@ -17,4 +17,15 @@
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
 	)
+	(fp_rect
+		(start -3.4 -3.4)
+		(end 3.4 3.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8ec16563-a726-4c85-9d81-f1e4711bd05d")
+	)
 )

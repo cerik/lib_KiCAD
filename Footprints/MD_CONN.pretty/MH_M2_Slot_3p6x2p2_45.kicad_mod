@@ -53,6 +53,17 @@
 			)
 		)
 	)
+	(fp_rect
+		(start -2.3 -1.6)
+		(end 2.3 1.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d18b3adc-bb31-446c-b5ff-e771f99db4a0")
+	)
 	(pad "" np_thru_hole oval
 		(at 0 0)
 		(size 3.6 2.2)
