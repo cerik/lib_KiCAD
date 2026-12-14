@@ -214,6 +214,17 @@
 			)
 		)
 	)
+	(fp_circle
+		(center 0 0)
+		(end 4 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "b011edc1-8a52-4223-9dfd-29e8eaab0825")
+	)
 	(pad "1" thru_hole oval
 		(at -1.75 0 90)
 		(size 1.6 1.6)

@@ -25,7 +25,7 @@
 		(uuid "7ab9d84c-5410-4634-abbf-643f5c55aa1e")
 		(effects
 			(font
-				(size 1 1)
+				(size 2.1 2.1)
 				(thickness 0.15)
 			)
 		)
@@ -38,7 +38,7 @@
 		(uuid "c3cba637-0883-4b87-86d2-94004b76d860")
 		(effects
 			(font
-				(size 1 1)
+				(size 2.1 2.1)
 				(thickness 0.15)
 			)
 		)
@@ -51,7 +51,7 @@
 		(uuid "229998c8-3ded-484e-9dcc-887dc3a8e934")
 		(effects
 			(font
-				(size 1 1)
+				(size 2.1 2.1)
 				(thickness 0.15)
 			)
 		)
@@ -72,7 +72,7 @@
 	)
 	(pad "" np_thru_hole circle
 		(at 0 0)
-		(size 1 1)
+		(size 2.1 2.1)
 		(drill 2.1)
 		(layers "*.Cu" "*.Mask")
 		(uuid "ac389250-e31d-4ab5-ba46-c007cb0adeea")

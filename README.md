@@ -130,6 +130,30 @@ off). Removed on 2026-12-14; the footprint is now 8.25 mm wide instead of 145.8 
 When importing footprints from EasyEDA, always check for `(zone ...)` blocks
 inside the `.kicad_mod` and delete them.
 
+## Self-built footprints: source and confidence
+
+Everything in this library was drawn by hand or imported from EasyEDA, so it is
+**not** backed by a vendor library. Verified against a source (datasheet or a
+KiCad-official equivalent) on 2026-12-14:
+
+| Footprint | Source | Status |
+|---|---|---|
+| `MD_BATT:CONN-TH_A2007WR-3P` | JST PH B3B/S3B (Spec/ePH.pdf) | pad 1.3 x 1.75, drill **0.75** (was 1.0, out of spec), pitch 2.0 |
+| `MD_CONN:AMP2.0-3P_Vertical` | JST PH B3B-PH-K-S envelope | body 4.5 x 7.9, drill 0.75, 3D = official B3B step (rotate 270) |
+| `MD_CONN:AMP2.0-3P_Horizontal` | JST PH S3B envelope | drill 0.75, **no 3D model** (unused on any board) |
+| `MD_HUB:CAP-TH_BD8.0-P3.50-D0.5-FD` | 8 mm radial electrolytic | pitch 3.5, drill 1.0, F.Fab circle 8 mm added |
+| `MD_BATT:Fuse_2410_6125Metric` | 2410/6125 land pattern | pads 2.4 x 2.6 at 4.6 pitch (was 1.8 x 1.6, too small for 10 A) |
+| `MD_CONN:MH_M2_2p3_NPTH` | 集成主控.DXF | Ø2.3 NPTH |
+| `MD_CONN:MH_M2_Slot_3p6x2p2_45` | earlier DXF | 3.6 x 2.2 slot |
+| `MD_CONN:SWD_Pads_1x04_P1.27mm` | 1.27 mm pitch test pads | 4 x 0.8 x 1.6 |
+| `MD_HUB:pad-2(thru)` | hand-drawn wire pad | 3.0 / ø1.8, 4.0 pitch |
+| `MD_HUB:pad` | M2.1 clearance | NPTH, size = drill = 2.1 |
+| **`MD_BATT:TS-H613_8P`** | **photo only** | 8 pads 2.5 mm pitch + 2 LED pads; **needs first-article check** |
+| **`MD_BATT:Bnana2.5X12.8` / `_2`** | **reference board only** | 1 pad ø1.7 / ø1.6, Ø6.8 body; **needs first-article check** |
+
+The last two rows are the only footprints whose dimensions come from a
+photograph rather than a drawing - measure a real part before ordering boards.
+
 ## AMP2.0 (A2007) connectors
 
 `MD_CONN:AMP2.0-3P_Vertical` and `_Horizontal` are the 2.0 mm-pitch servo
