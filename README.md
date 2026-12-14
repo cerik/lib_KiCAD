@@ -140,7 +140,7 @@ KiCad-official equivalent) on 2026-12-14:
 |---|---|---|
 | `MD_BATT:CONN-TH_A2007WR-3P` | JST PH B3B/S3B (Spec/ePH.pdf) | pad 1.3 x 1.75, drill **0.75** (was 1.0, out of spec), pitch 2.0 |
 | `MD_CONN:AMP2.0-3P_Vertical` | JST PH B3B-PH-K-S envelope | body 4.5 x 7.9, drill 0.75, 3D = official B3B step (rotate 270) |
-| `MD_CONN:AMP2.0-3P_Horizontal` | JST PH S3B envelope | drill 0.75, **no 3D model** (unused on any board) |
+| `MD_CONN:AMP2.0-3P_Horizontal` | **copy of KiCad official `JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal`** (2026-12-14) | pads 1/2/3 at x = 0/2/4, 1.2 x 1.75, drill 0.75, body extends +Y, 3D = official S3B step |
 | `MD_HUB:CAP-TH_BD8.0-P3.50-D0.5-FD` | 8 mm radial electrolytic | pitch 3.5, drill 1.0, F.Fab circle 8 mm added |
 | `MD_BATT:Fuse_2410_6125Metric` | 2410/6125 land pattern | pads 2.4 x 2.6 at 4.6 pitch (was 1.8 x 1.6, too small for 10 A) |
 | `MD_CONN:MH_M2_2p3_NPTH` | 集成主控.DXF | Ø2.3 NPTH |
@@ -162,7 +162,7 @@ connector family used by `MD-BATT-01` (J4) and `MD-HUB-IMU-01` (J1).
 | Part | Body | 3D |
 |---|---|---|
 | `AMP2.0-3P_Vertical` | rebuilt 2026-12-13: 3 pads 0.75 mm drill, body 4.5 x 7.9 mm (1.7 mm from the pad row to the locking side, per JST PH B3B), silk + F.Fab + courtyard | `JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical.step`, `rotate 270` |
-| `AMP2.0-3P_Horizontal` | 3 pads, body 8.0 x 4.5 mm (idealised) | none - the JST `S3B-PH-K` model is 7.6 mm deep and would not match this outline |
+| `AMP2.0-3P_Horizontal` | rebuilt 2026-12-14 as an exact copy of KiCad official `JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal`: pads 1/2/3 at x = 0/2/4 (2.0 mm pitch), 1.2 x 1.75, drill 0.75, body 8.0 x 7.7 mm extending +Y (opening faces +Y) | `JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal.step`, no offset |
 
 `MD_BATT:CONN-TH_A2007WR-3P` is the right-angle variant actually fitted on
 `MD-HUB-IMU-01` until 2026-12-13; it maps to
