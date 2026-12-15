@@ -159,16 +159,16 @@
 		(layer "F.SilkS")
 		(uuid "97046459-e4db-4a52-8af0-00dcf29246f6")
 	)
-	(fp_rect
-		(start -2.8 -1.05)
-		(end 2.8002 1.05)
+	(fp_circle
+		(center 0 0)
+		(end 4.25 0)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "ddd445b9-cf51-419a-b129-faf7882fe1da")
+		(uuid "0527a361-5bc9-475f-8551-0e7814a082d9")
 	)
 	(fp_circle
 		(center -1.75 0)
