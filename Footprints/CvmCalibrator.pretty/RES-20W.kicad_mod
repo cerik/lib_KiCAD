@@ -1,0 +1,170 @@
+(footprint "RES-20W"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R7"
+		(at 15.800616 -11.884645 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e37c9eee-9847-44e4-b3e3-9df8b1e7c4f2")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Value" "1R"
+		(at 9.981066 -5.942065 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "299bfa8b-65d1-4f0f-af51-beb05a95b19e")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3fa1f4ca-d65d-4f60-884e-978e4e00fced")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ffeecfa3-a9a1-476d-b569-baff6d22273f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "*RES-20W*")
+	(sheetname "/")
+	(sheetfile "Calib_I_ref.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.006 -12.00001)
+		(end -0.006 -0.00001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a406507-5668-4fb9-8622-d96f5a92e3ff")
+	)
+	(fp_line
+		(start -0.006 -12.00001)
+		(end 19.994 -12.00001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e575d9e0-6171-4e4f-a072-ddb895fd26d7")
+	)
+	(fp_line
+		(start -0.006 -6.00001)
+		(end 19.994 -6.00001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2d3e284a-b291-469e-937b-c53bb5a1e558")
+	)
+	(fp_line
+		(start -0.006 -0.00001)
+		(end 19.994 -0.00001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1257159d-398e-4188-81d1-38d4fc4adafd")
+	)
+	(fp_line
+		(start 6.244 -6.00001)
+		(end 13.744 -6.00001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f12333c1-aa0e-4b5b-9869-401e0a6a1b57")
+	)
+	(fp_line
+		(start 9.994 -12.00001)
+		(end 9.994 -0.00001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18f03047-fd2f-40b0-a056-c9d0b052bd91")
+	)
+	(fp_line
+		(start 19.994 -12.00001)
+		(end 19.994 -0.00001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "658531e7-2246-4715-b790-5145a59af069")
+	)
+	(pad "1" thru_hole rect
+		(at 6.244 -6.00001)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "92c8ba0c-4730-4c2e-93b1-78ebe6161973")
+	)
+	(pad "1" smd rect
+		(at 7.874 -5.96392)
+		(size 2.5 2.54)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f4f8e18c-7cc5-4d8a-aec1-4b0bacf84ec0")
+	)
+	(pad "2" smd rect
+		(at 12.114 -5.96392 180)
+		(size 2.5 2.54)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7ff0dd3f-a486-453c-939d-b2c11b4f193a")
+	)
+	(pad "2" thru_hole circle
+		(at 13.744 -6.00001)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "a058bb82-b54a-4a2e-86be-4f7ff9700b6f")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/POWER_RES20W_20x12x15.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

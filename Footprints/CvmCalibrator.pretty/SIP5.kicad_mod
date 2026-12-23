@@ -1,0 +1,164 @@
+(footprint "SIP5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J**"
+		(at 5.095494 -0.051889 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "515866d5-9a69-44bb-a8b9-1b21b638d4ea")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Value" "SIP5"
+		(at 4.929434 0.124634 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "17ee7a10-8510-470c-a1b9-ac0336ebddfb")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc607d33-a934-4e3c-85c2-903399a9fe48")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "906679a1-e0fb-4839-af60-897679ec626d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "Core_Iref")
+	(sheetfile "Core_Iref.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.27 1.27)
+		(end -1.27 -1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3b469e66-6b52-4f17-8f54-36b878b44429")
+	)
+	(fp_line
+		(start 1.27 1.27)
+		(end 1.27 -1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "44cf0119-b0ec-445a-b513-0ef0d32bdf89")
+	)
+	(fp_line
+		(start 11.43 -1.27)
+		(end -1.27 -1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83509c12-9a0f-4c12-82f8-30655f3d60c6")
+	)
+	(fp_line
+		(start 11.43 1.27)
+		(end -1.27 1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0850ca29-90ad-4377-9bb2-e22c888f80ac")
+	)
+	(fp_line
+		(start 11.43 1.27)
+		(end 11.43 -1.27)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "30b6813a-f38b-4d44-ac34-6967f7173976")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.27 1.27)
+		(drill 0.8128)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dc87f33e-3b77-404f-ad37-1ee2d8c43b36")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.27 1.27)
+		(drill 0.8128)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "0eb49e93-a417-4a03-9e0f-8bb529506d0d")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 0)
+		(size 1.27 1.27)
+		(drill 0.8128)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "d9ce8d1e-377d-44ce-b9d0-63fcbd66b2f1")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 1.27 1.27)
+		(drill 0.8128)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "0f8e572e-0dca-4e57-a204-8b48fb350919")
+	)
+	(pad "5" thru_hole circle
+		(at 10.16 0)
+		(size 1.27 1.27)
+		(drill 0.8128)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "9f7c0801-1718-4c10-ab2e-1e636700beed")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/HDR_SIP5.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

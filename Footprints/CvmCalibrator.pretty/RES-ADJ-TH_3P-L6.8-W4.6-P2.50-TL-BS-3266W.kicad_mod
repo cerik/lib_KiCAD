@@ -1,0 +1,414 @@
+(footprint "RES-ADJ-TH_3P-L6.8-W4.6-P2.50-TL-BS-3266W"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R20"
+		(at -3.72054 -7.525254 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ba4a91f2-1038-4b0a-aef9-4b4779f0e27e")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Value" "100K"
+		(at -1.327495 -2.527114 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6c7576dc-96c0-4640-a4fb-5715b18a0cdc")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19283471-8150-45cc-8c46-6f0aadb22793")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef8e6f8f-5fcc-4761-91c9-e552f3a4a908")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "NAME" "100kΩ"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4d1ac439-0da0-4596-aa20-2fa860870c40")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SYMBOL" "3266W-1-104"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2fac9b09-25d2-4bf5-972e-3211480b8fca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DEVICE" "3266W-1-104"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e79fc724-947c-4fa5-b9d2-3eec866ca33a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC PART NAME" "100kΩ ±10%"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48eb432d-6f6c-4bf9-9e41-bef38122917d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER PART" "C118925"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e58fbe2c-53e8-4c24-95bd-640fa847f7d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "BOCHEN(博晨)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2beeb56-55dd-4d18-86c2-2483f5371a5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER PART" "3266W-1-104"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "85515118-7d0a-4aae-9437-fc694be9fb2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER FOOTPRINT" "插件"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2d8dd02f-256a-4a4a-935e-4c0377f01984")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB PART CLASS" "Extended Part"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4369a4c1-9cc2-4043-90fe-0510a95bc478")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DATASHEET_1" "https://atta.szlcsc.com/upload/public/pdf/source/20171114/C118925_15106326585851117414.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a3ff83ef-170c-4ffe-ab2e-d2f4112baf2b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER" "LCSC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2482ae5d-f921-4061-9fe4-de316200a274")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ADD INTO BOM" "yes"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48c1d828-c62b-471b-b927-553e112f7110")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CONVERT TO PCB" "yes"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb5a55fa-705f-43db-b458-eb4af2c12de4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ALTIUM_VALUE" "100kΩ"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2367dd32-1495-4beb-99eb-6d7d9d304850")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "TOLERANCE" "±10%"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6416a66f-00f5-467c-a522-bd22beb37cf3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "*RES-ADJ-TH_3P-L6.8-W4.6-P2.50-TL-BS-3266W*")
+	(sheetname "/")
+	(sheetfile "Calib_I_ref.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.56995 -5.89973)
+		(end -3.56995 0.90025)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cbc07cc7-6386-4650-9a08-1f4213dd7e61")
+	)
+	(fp_line
+		(start -2.37005 -0.29985)
+		(end -3.16995 -0.29985)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "191efe12-4976-4121-9d9a-65b12b3f718b")
+	)
+	(fp_line
+		(start -1.58997 -0.29985)
+		(end -2.37005 -0.29985)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "31fd08a0-71c9-412a-a27d-bfe39856e06c")
+	)
+	(fp_line
+		(start -1.58997 -0.29985)
+		(end -2.37005 -0.29985)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "74ab6cd1-a4a9-431f-bfcf-505c0e490eff")
+	)
+	(fp_line
+		(start -0.41634 -5.89973)
+		(end -3.56995 -5.89973)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "095e6815-d183-45b6-b5c1-1a2f03810b76")
+	)
+	(fp_line
+		(start -0.41634 0.90025)
+		(end -3.56995 0.90025)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "65f444ba-1eaa-4e87-b00c-5e5d85f6c512")
+	)
+	(fp_line
+		(start 1.00005 -5.89973)
+		(end 0.41643 -5.89973)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c11aa56-0eef-459a-bd11-d30b2b112c7d")
+	)
+	(fp_line
+		(start 1.00005 -5.89973)
+		(end 1.00005 0.90025)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "521a35fd-dbf6-4a72-8e68-b82d125f00c4")
+	)
+	(fp_line
+		(start 1.00005 0.90025)
+		(end 0.41643 0.90025)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70643e17-6047-4b4f-9250-039ccc1167d9")
+	)
+	(fp_circle
+		(center -2.37005 -0.29985)
+		(end -2.37005 0.50025)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b94e159e-d838-4de6-a26c-1ad3110114ee")
+	)
+	(fp_circle
+		(center -0.05002 -1.19977)
+		(end -0.05002 -1.09969)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6d514269-2048-4d79-b425-9ec20589ad5f")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0 270)
+		(size 1.524 1.524)
+		(drill 0.762
+			(offset -0.00003 -0.00013)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.0508)
+		(thermal_bridge_angle 90)
+		(uuid "ea79db8d-d1f5-4e0f-b898-40593def40f7")
+	)
+	(pad "2" thru_hole circle
+		(at -2.49974 -2.49974 270)
+		(size 1.524 1.524)
+		(drill 0.762
+			(offset 0.0001 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.0508)
+		(thermal_bridge_angle 90)
+		(uuid "88cd9404-2ce7-492d-ac9c-efc05e6d5515")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -4.99999 270)
+		(size 1.524 1.524)
+		(drill 0.762
+			(offset -0.00003 -0.00013)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.0508)
+		(thermal_bridge_angle 90)
+		(uuid "c7996f82-b9d3-4dac-b785-9803d4213b7e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/TRIMMER_3266W.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

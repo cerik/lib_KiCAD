@@ -1,0 +1,213 @@
+(footprint "RX24-100W"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R28"
+		(at -0.054131 -0.009638 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "664403b9-00ac-4e59-b989-2a05727a6935")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "1R-BackUp"
+		(at -0.916215 47.844202 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "072b9ab5-8d0f-45a3-bdac-981e65f2e395")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd2762e5-03bb-4779-a95d-449a8ee73dd8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2ef2f3ec-030a-4389-b93a-4dd0ecd702cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "*RX24-100W*")
+	(sheetname "/")
+	(sheetfile "Calib_I_ref.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -46 0.007)
+		(end -30 0.007)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5453d1a-ceda-4737-b3c5-b33257f9e91c")
+	)
+	(fp_line
+		(start -30 -7.493)
+		(end 30 -7.493)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f2b77b48-5f00-453e-9244-fb8ac10c3506")
+	)
+	(fp_line
+		(start -30 7.507)
+		(end -30 -7.493)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1d3b4080-d061-4cd8-945c-560ccb73bbb4")
+	)
+	(fp_line
+		(start -30 7.507)
+		(end 30 7.507)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b5870d33-57cc-4440-a887-8a4493c69049")
+	)
+	(fp_line
+		(start -30 10.507)
+		(end 0 10.507)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ad595d50-5e16-44e1-9ef3-8643687a8ee9")
+	)
+	(fp_line
+		(start -30 13.507)
+		(end -30 7.507)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e1c06077-0c02-41f9-b712-709831365e3c")
+	)
+	(fp_line
+		(start -30 13.507)
+		(end 30 13.507)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a21ee9d8-f3fa-4ea8-bc2b-70e85dea6613")
+	)
+	(fp_line
+		(start -22 10.507)
+		(end 22 10.507)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2e44cc3f-a5fb-46f3-99ea-b3117e205963")
+	)
+	(fp_line
+		(start 0 10.507)
+		(end 30 10.507)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56a6f861-9efd-4ee3-bb63-284d54f9137c")
+	)
+	(fp_line
+		(start 0 13.507)
+		(end 0 7.507)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2ca7d88c-0b14-4b4d-9d6a-ce8b90003b04")
+	)
+	(fp_line
+		(start 30 0.007)
+		(end 46.00001 0.007)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a7340feb-0cb1-4657-922c-46dbc8118084")
+	)
+	(fp_line
+		(start 30 7.507)
+		(end 30 -7.493)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "344c0a63-58a7-4380-b736-7be3befb5f22")
+	)
+	(fp_line
+		(start 30 13.507)
+		(end 30 -7.493)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c49493d4-f210-46ec-9236-aa7b52af29eb")
+	)
+	(pad "1" smd rect
+		(at 41.176 0)
+		(size 10 8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5bf0bf5b-9378-4de2-80e3-5a39e023fa25")
+	)
+	(pad "2" smd rect
+		(at -41.176 0 180)
+		(size 10 8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "94082bf7-ef5a-481d-94b5-6745f9442326")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/POWER_RX24_100W_92x21x16.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

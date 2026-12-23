@@ -1,0 +1,143 @@
+(footprint "IND-SMD_L12.0-W12.0_SLH1207S100MTT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "L1"
+		(at -0.065074 -0.027274 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "acdf7fd6-465c-48e6-bfb8-6bcecc09206f")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Value" "CDRH127/LDNP-150MC"
+		(at -0.140185 -0.029814 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d20c9ad4-0330-485c-82e3-8febcecbd79c")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "754bde6f-f3f4-490f-997d-34c16d0a9171")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Inductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2fdcc3bf-28d5-4949-8853-f718a79d6aaa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "*IND-SMD_L12.0-W12.0_SLH1207S100MTT*")
+	(sheetname "/")
+	(sheetfile "Calib_I_ref.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.096 -6.096)
+		(end -6.096 -3.23114)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2c11dbe0-8173-4b67-a8e4-a80dd4544204")
+	)
+	(fp_line
+		(start -6.096 3.23113)
+		(end -6.096 6.096)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "37f51306-3ee3-4866-b0f4-b048bb11f430")
+	)
+	(fp_line
+		(start 6.096 -6.096)
+		(end -6.096 -6.096)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1d6040f-7d07-482d-8add-fe7255a43f18")
+	)
+	(fp_line
+		(start 6.096 -6.096)
+		(end 6.096 -3.23114)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e246728f-60a6-4537-b797-cb9fbae4d8ea")
+	)
+	(fp_line
+		(start 6.096 3.23113)
+		(end 6.096 6.096)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "99478f67-fb03-479d-8e5a-47e749d47954")
+	)
+	(fp_line
+		(start 6.096 6.096)
+		(end -6.096 6.096)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e67ad9ad-b425-4eea-b0ea-64e8c69e892f")
+	)
+	(pad "1" smd rect
+		(at 5.715 0)
+		(size 4.5 5.99999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a56760c0-e75c-49b9-8417-5df08f229f6f")
+	)
+	(pad "2" smd rect
+		(at -5.715 0)
+		(size 4.5 5.99999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "906ae7b3-49a5-47db-b9fa-90f9f84707a7")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IND_CDRH127.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

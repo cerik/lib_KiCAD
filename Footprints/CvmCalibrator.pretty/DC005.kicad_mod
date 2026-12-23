@@ -1,0 +1,145 @@
+(footprint "DC005"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J7"
+		(at 0.12301 0.50327 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "caf1ba6d-c4d3-4342-a524-65efb6ff9234")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "DC005"
+		(at -0.63899 0.50327 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d26b70aa-202d-4ae8-a8bc-f6cb77631303")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1c25334-9074-4fb5-80dd-f9d0ec125f13")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68a8439e-1965-428d-9b00-6a688d151473")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "Core_Iref")
+	(sheetfile "Core_Iref.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.3518 -6.3)
+		(end 4.6482 -6.3)
+		(stroke
+			(width 0.1778)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a1e3cf4-4881-4995-bb5e-db6f9811ea80")
+	)
+	(fp_line
+		(start -4.3518 7.5)
+		(end -4.3518 -6.3)
+		(stroke
+			(width 0.1778)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b57c618-e2c1-4043-8b6d-48399554c046")
+	)
+	(fp_line
+		(start -4.3518 7.5)
+		(end 4.6482 7.5)
+		(stroke
+			(width 0.1778)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "966ef9a9-6aa3-456c-871d-0eaecc0797f2")
+	)
+	(fp_line
+		(start -4.3434 4.1902)
+		(end 4.6228 4.1902)
+		(stroke
+			(width 0.1778)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "feeb26e1-aa19-47f4-843e-d3e921cb8222")
+	)
+	(fp_line
+		(start 4.6482 7.5)
+		(end 4.6482 -6.3)
+		(stroke
+			(width 0.1778)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13ccc13b-6208-4e77-9445-0824920604c6")
+	)
+	(pad "1" thru_hole oval
+		(at 0 0)
+		(size 4.572 1.524)
+		(drill oval 3 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2492bd8a-1c3d-4c1d-a207-b740628118fc")
+	)
+	(pad "2" thru_hole oval
+		(at 0 -6.3 180)
+		(size 4.572 1.524)
+		(drill oval 3 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "11ecb3eb-5a40-425e-84b0-cca8baf1c8de")
+	)
+	(pad "3" thru_hole oval
+		(at 4.6482 -3.3028 90)
+		(size 4.572 1.524)
+		(drill oval 3 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "46aba158-eb24-4864-9a4a-825cc7d3cee6")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/CONN_DC005.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,122 @@
+(footprint "RES0603"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R**"
+		(at 0.08925 0.015494 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ce85d61a-662f-428b-a26b-0678c578f43f")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Value" "RES0603"
+		(at 0.027445 0.014574 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0e13ec5b-43e3-4815-899b-cdea254ccfe2")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a855e2b8-b8f6-4625-b88f-eab2b8bdd4a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "969eb9fb-ebb3-45b4-bbe8-5d3a01caadfa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "Core_Iref")
+	(sheetfile "Core_Iref.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.38456 -0.62255)
+		(end 1.3843 -0.62255)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a51bb2f6-1b31-4fc7-93ea-b337c3ee8bf0")
+	)
+	(fp_line
+		(start -1.38456 0.6223)
+		(end -1.38456 -0.62255)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89930019-8b8c-4c60-866c-c5f4aade904e")
+	)
+	(fp_line
+		(start -1.38456 0.6223)
+		(end 1.3843 0.6223)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "712f4633-b641-4612-811f-89944850cdb3")
+	)
+	(fp_line
+		(start 1.3843 0.6223)
+		(end 1.3843 -0.62255)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "572b5913-24c2-4cdf-a251-62d707cf859d")
+	)
+	(pad "1" smd rect
+		(at -0.762 0)
+		(size 0.8128 0.8128)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fb0be476-1f81-44c3-9208-0266b2c8b053")
+	)
+	(pad "2" smd rect
+		(at 0.762 0)
+		(size 0.8128 0.8128)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7eab2ced-7e31-4311-aa38-86fd3ded851e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/SMD_RES0603.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

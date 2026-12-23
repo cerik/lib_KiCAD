@@ -1,0 +1,142 @@
+(footprint "1206"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R**"
+		(at -1.689776 -0.0531 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "211671a2-1374-44d3-b854-5206c33bb0e5")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Value" "1206"
+		(at 1.726524 -0.060115 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c6ba4800-d18f-40f7-b0ba-82f30b01ed9d")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e49369d1-2048-4eff-a02d-17a41365c0a9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80c1a802-087d-4103-8619-75917549686d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "Core_Iref")
+	(sheetfile "Core_Iref.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.27 1.27)
+		(end -1.27 -1.27)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "81113095-24dc-4745-a9ee-925a99d307e6")
+	)
+	(fp_line
+		(start 0.635 -1.27)
+		(end -1.27 -1.27)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "41f3292d-6f2d-440e-8774-2820a3dd94d2")
+	)
+	(fp_line
+		(start 0.635 1.27)
+		(end -1.27 1.27)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d7eb3c3a-2f05-497d-8f6d-bd22ea3bb5db")
+	)
+	(fp_line
+		(start 4.699 -1.27)
+		(end 2.794 -1.27)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "047a53e1-77d7-4c26-8f90-f8fbb8210546")
+	)
+	(fp_line
+		(start 4.699 1.27)
+		(end 2.794 1.27)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "33115f78-3a26-4859-9d9b-dcf057096740")
+	)
+	(fp_line
+		(start 4.699 1.27)
+		(end 4.699 -1.27)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1ff86bc-e433-4473-a2e0-5d88ca2d33f7")
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 1.524 1.524)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a623b53c-93dc-47ab-9e39-1e62ef2e2874")
+	)
+	(pad "2" smd rect
+		(at 3.429 0)
+		(size 1.524 1.524)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d15a37cf-b552-4272-814c-38d9d7247c1f")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/SMD_1206.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,52 @@
+﻿footprint_id,kind,model_file,shape,body_l_mm,body_w_mm,height_mm,axis,center_local_x,center_local_y,instances,joints,source
+Private:RES0603,custom,SMD_RES0603.step,chip,1.6,0.8,0.8,x,0.0,0.0,63,2,"0603 chip, typical 1.6x0.8x0.8 mm"
+MountingHole:MountingHole_3.2mm_M3,none,,mechanical_hole,,,,,,,11,,mechanical hole/no 3D component
+Private:SOIC8,custom,IC_SOIC8.step,ic,4.9,3.9,1.8,y,2.54,1.905,12,8,"SOIC-8, 3.9x4.9x1.8 mm"
+Private:SIP1,custom,TP_MHDR1.step,testpoint,,,5.0,,0.0,0.0,3,1,"single-pin pad/test point, 5 mm pin height assumed"
+Private:CAP0603N(C1608),custom,SMD_CAP0603.step,chip,1.6,0.8,0.9,x,0.0,0.0,42,2,"0603 MLCC, typical 1.6x0.8x0.9 mm"
+CurMeter:BXXXXS-1WR3,custom,DCDC_B0524S.step,dcdc,11.6,6.0,10.16,x,-0.0,-2.1,4,4,"MORNSUN B_S-1WR3, 11.60x6.00x10.16 mm"
+CurMeter:SW-SMD_10P-P1.27-L7.8-W5.4,custom,SW_DIP_5P.step,dip_switch,7.8,5.4,2.6,x,-0.0,-0.0,2,10,"5-position SMD DIP switch, body 7.8x5.4x2.6 mm"
+Private:SOP-4_L3.9-W4.4-P2.54-LS7.0-BR,custom,IC_SOP4.step,ic,4.4,3.9,2.1,y,0.0,0.0,9,4,"SOP-4 optocoupler, 3.9x4.4x2.1 mm"
+Private:RES0805,custom,SMD_RES0805.step,chip,2.0,1.25,0.7,x,0.0,0.0,15,2,"0805 chip, typical 2.0x1.25x0.7 mm"
+Private:SIP12,custom,HDR_SIP12.step,header,30.48,2.54,11.5,x,13.97,0.0,0,12,"2.54 mm vertical pin header, 12P, pin height 11.5 mm"
+Private:0805,custom,SMD_0805_HV.step,chip,2.0,1.25,1.5,x,1.143,0.0,7,2,0805 100V/10uF; conservative height 1.5 mm
+Private:SOT23,custom,IC_SOT23.step,ic,2.9,1.3,1.1,x,-0.0,0.0,10,3,"SOT-23, typical 2.9x1.3x1.1 mm"
+Private:SIP5,custom,HDR_SIP5.step,header,12.7,2.54,11.5,x,5.08,0.0,0,5,"2.54 mm vertical pin header, 5P, pin height 11.5 mm"
+LED_THT:LED_D3.0mm_Horizontal_O1.27mm_Z2.0mm,standard,LED_D3.0mm_Horizontal_O1.27mm_Z2.0mm.step,led,3.47,6.87,3.9,x,1.27,2.835,4,,KiCad standard LED_THT right-angle 3 mm LED model; footprint-aligned; body height 3.9 mm above board
+Private:SIP12_1,custom,HDR_SIP12.step,header,30.48,2.54,11.5,x,13.97,0.0,0,12,"2.54 mm vertical pin header, 12P, pin height 11.5 mm"
+Private:QFN32,custom,IC_QFN32.step,ic,5.0,5.0,0.9,x,0.0,-0.0,2,12,"QFN-32, 5.0x5.0x0.9 mm (PY32F072 QFN32)"
+Private:TO-252-2,custom,IC_TO252.step,ic,6.6,6.0,2.4,x,2.362,-3.876,2,3,"TO-252/DPAK, 6.6x6.0x2.4 mm"
+Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal,standard,JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal.step,standard_connector,9.9,11.5,6.1,x,2.5,3.45,0,,KiCad standard Connector_JST 3D model; footprint-aligned
+Private:SOT-89-3_L4.5-W2.5-P1.50-LS4.2-BR,custom,IC_SOT89.step,ic,4.5,2.5,1.6,y,-0.463,0.0,2,4,"SOT-89, typical 4.5x2.5x1.6 mm"
+Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal,standard,JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal.step,standard_connector,12.4,11.5,6.1,x,3.75,3.45,0,,KiCad standard Connector_JST 3D model; footprint-aligned
+Private:SOD-123_NUM,custom,DIODE_SOD123.step,diode,2.8,1.6,1.2,x,0.0,0.0,4,2,"SOD-123, typical 2.8x1.6x1.2 mm"
+Private:res0805,custom,SMD_CAP0805.step,chip,2.0,1.25,1.0,x,0.0,0.0,8,2,"0805 MLCC, typical 2.0x1.25x1.0 mm"
+Private:SMB,custom,DIODE_SMB.step,diode,4.6,3.6,2.3,x,2.31,0.001,2,2,"SMB, typical 4.6x3.6x2.3 mm"
+CurMeter:RELAY-TH_HF46F-XX-HS1XX-XXX,custom,RELAY_HF46F.step,relay,20.5,7.2,15.3,x,-0.05,0.262,5,4,"Hongfa HF46F, 20.5x7.2x15.3 mm"
+Private:MSOP-10,custom,IC_MSOP10.step,ic,3.0,3.0,1.1,x,0.0,0.0,1,10,"MSOP-10, 3.0x3.0x1.1 mm"
+VolCurMeter_Calib_Board_V1:RES-5W,custom,POWER_RES5W_13x10x26p5.step,power,13.0,10.0,26.5,x,6.436,-4.939,2,4,"5W radial cement resistor, 13x9x26.5 mm (DigiKey typical); plan adjusted to 13x10"
+VolCurMeter_Calib_Board_V1:IND-SMD_L12.0-W12.0_SLH1207S100MTT,custom,IND_CDRH127.step,inductor,12.3,12.3,8.0,x,0.0,0.0,1,2,"Sumida CDRH127, 12.3x12.3x8.0 mm max"
+Private:LED-0603,custom,LED_0603.step,chip,1.6,0.8,0.7,x,0.0,0.0,5,2,"0603 LED, typical 1.6x0.8x0.7 mm"
+VolCurMeter_Calib_Board_V1:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP,custom,IC_SOP8_EP.step,ic,4.9,3.9,1.8,x,0.0,0.0,1,12,"SOP-8 exposed pad, 3.9x4.9x1.8 mm"
+Private:RES-3296W,custom,TRIMMER_3296W.step,trimmer,9.53,4.83,10.03,y,-0.067,0.0,1,3,"Bourns 3296W, 9.53x4.83x10.03 mm"
+MountingHole:MountingHole_4mm,none,,mechanical_hole,,,,,,,4,,mechanical hole/no 3D component
+CurMeter:DC005,custom,CONN_DC005.step,connector_dc,14.2,9.0,11.0,y,0.485,0.263,1,3,"DC005 5.5x2.1 barrel jack per Components/DC005_5.5x2.1.webp: body 9.0x11.0x14.2 mm, barrel OD 6.3 / ID 5.5 mm, center pin 2.0 mm."
+,none,,mechanical_hole,,,,,,,1,,mechanical hole/no 3D component
+VolCurMeter_Calib_Board_V1:RX24-100W,custom,POWER_RX24_100W_92x21x16.step,power,92.35,21.0,16.0,x,0.0,3.007,2,2,"100W small aluminum resistor matched to Components/功率电阻_1.webp: body 60x21x16 mm, 6 mm side mounting flange, 44 mm mounting-hole spacing, overall 92.35x21 mm. Not the large 100W 100x52x29 mm type."
+Private:SOD-123_num,custom,DIODE_SOD123.step,diode,2.8,1.6,1.2,x,0.0,0.0,1,2,"SOD-123, typical 2.8x1.6x1.2 mm"
+CurMeter:RES-ADJ-TH_3P-L6.8-W4.6-P2.50-TL-BS-3266W,custom,TRIMMER_3266W.step,trimmer,6.35,4.31,6.85,y,-1.285,-2.5,1,3,"Bourns 3266W, 6.35x4.31x6.85 mm"
+Private:1210,custom,SMD_1210.step,chip,3.2,2.5,0.9,x,1.714,0.0,2,2,"1210 chip, typical 3.2x2.5x0.9 mm"
+Private:CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD,custom,CAP_330uF_D6p3.step,electrolytic,6.3,6.3,7.7,x,0.0,0.0,1,2,"SMD electrolytic 330uF, 6.3 mm dia; height 7.7 mm assumed"
+Private:1206,custom,SMD_1206.step,chip,3.2,1.6,0.8,x,1.714,0.0,4,2,"1206 chip, typical 3.2x1.6x0.8 mm"
+Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,standard,JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal.step,standard_connector,7.4,11.5,6.1,x,1.25,3.45,1,,KiCad standard Connector_JST 3D model; footprint-aligned
+Private:USB-C-SMD_KH-TYPE-C-16P,custom,CONN_USBC_16P.step,connector_usb,7.55,8.94,3.26,y,-0.0,-0.996,1,12,"Kinghelm KH-TYPE-C-16P, 8.94x7.55x3.26 mm"
+Private:SMC_L6.9-W5.9-LS7.9-RD,custom,DIODE_SMC.step,diode,7.0,5.9,2.5,x,0.0,0.0,1,2,"SMC, typical 7.0x5.9x2.5 mm"
+Private:UDFN3030-10_L3.1-W3.1-P0.50-BL-EP,custom,IC_UDFN3030.step,ic,3.1,3.1,0.8,x,-0.0,0.0,2,11,UDFN-10 3.1x3.1x0.8 mm
+VolCurMeter_Calib_Board_V1:RES-20W,custom,POWER_RES20W_20x12x15.step,power,20.0,12.0,15.0,x,9.935,-5.939,1,4,Footprint body 20x12 mm; conservative height 15 mm (20W resistor)
+Private:SOT23-6,custom,IC_SOT23-6.step,ic,2.9,1.6,1.1,x,0.0,0.0,1,6,"SOT-23-6, typical 2.9x1.6x1.1 mm"
+Private:KDR-3.81-6P,custom,TERMINAL_KDR_3.81_6P.step,connector_terminal,25.71,16.8,18.2,x,0.0,-5.2,2,,"KDR-3.81-6P spring terminal per Cixi Jiemin JM15EDGKDR-3.81 drawing and Components/KDR-3.81.webp: 6 pins at 3.81 mm pitch, body 25.71x16.8x18.2 mm, 6 round wire entries and red spring buttons both on the same front/outer (+Y) face, red buttons above the wire entries, 2 mounting pegs; footprint geometry from original Altium I-board J5."
+Private:DC005,custom,CONN_DC005.step,connector_dc,14.2,9.0,11.0,y,0.485,0.263,1,3,"DC005 5.5x2.1 barrel jack per Components/DC005_5.5x2.1.webp: body 9.0x11.0x14.2 mm, barrel OD 6.3 / ID 5.5 mm, center pin 2.0 mm."
+Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,standard,PinHeader_1x05_P2.54mm_Vertical.step,header,12.7,2.54,11.5,x,5.08,0.0,2,,"KiCad standard Connector_PinHeader_2.54mm 3D model; 1x05 vertical, 2.54 mm pitch"
+Fuse:Fuse_1206_3216Metric,standard,Fuse_1206_3216Metric.step,fuse,3.2,1.6,1.6,x,1.6,0.0,2,,KiCad standard Fuse 3D model; 1206 3216 metric
+Diode_SMD:D_SMB,standard,D_SMB.step,diode,4.6,3.6,2.3,x,2.31,0.0,2,,KiCad standard Diode_SMD 3D model; SMB (DO-214AA)
+Private:XH1.5_1x3P,pending,,connector_pending,6.35,3.46,,x,0.0,0.0,1,3,XH1.5 1x3P vertical through-hole per reference meter J6; exact 3D STEP not in reference project; model pending

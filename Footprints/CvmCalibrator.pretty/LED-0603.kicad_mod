@@ -1,0 +1,152 @@
+(footprint "LED-0603"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "LED**"
+		(at 0.749056 -0.455507 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "38ade92c-87d0-4089-b4a4-35eb9a5d6006")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Value" "LED-0603"
+		(at -0.058924 -0.198294 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2d20522e-584d-42be-9001-089946ffe950")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55d2bc0f-232e-4c65-9d1e-f436bac42414")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e35167c8-8915-46cb-ac3b-5b09f1a199bd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "Core_Iref")
+	(sheetfile "Core_Iref.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.397 -0.762)
+		(end -1.397 0.762)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0bcaa453-e80c-4502-8a3b-cdca6798aaa2")
+	)
+	(fp_line
+		(start 1.397 -0.762)
+		(end -1.397 -0.762)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e0322268-8910-4c16-a6d3-52eec9353b33")
+	)
+	(fp_line
+		(start 1.397 -0.762)
+		(end 1.397 0.762)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "758e01f4-64ee-4b21-9b9b-6dd597cab7a5")
+	)
+	(fp_line
+		(start 1.397 0.762)
+		(end -1.397 0.762)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b904ac37-829d-46e6-bccb-f747ca48c49b")
+	)
+	(fp_line
+		(start 1.9558 -0.762)
+		(end 1.397 -0.762)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ae4a253-5af1-4737-89b2-0ffc99d31294")
+	)
+	(fp_line
+		(start 1.9558 -0.762)
+		(end 1.9558 0.762)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "66722e2b-e926-4e6a-a9de-6c8943b44833")
+	)
+	(fp_line
+		(start 1.9558 0.762)
+		(end 1.397 0.762)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18353065-14f3-4aa3-833e-da7d5aa543fd")
+	)
+	(pad "1" smd rect
+		(at -0.762 0 90)
+		(size 1.016 0.762)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "543ce349-4fa0-4d36-8382-cab5c9be40f4")
+	)
+	(pad "2" smd rect
+		(at 0.762 0 90)
+		(size 1.016 0.762)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b1b4e44a-afe4-459f-98ac-388a8dc005ae")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/CvmCalibrator/LED_0603.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
