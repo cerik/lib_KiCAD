@@ -185,7 +185,7 @@
 		(uuid "433afec1-28ee-4ff5-9674-75d6ef50b9e1")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IC_TO252.step"
+	(model "${KICAD_USER_3DMOD}/IC_TO252.step"
 		(offset
 			(xyz 0 0 0)
 		)

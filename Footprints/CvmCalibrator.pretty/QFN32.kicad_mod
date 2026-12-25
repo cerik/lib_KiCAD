@@ -357,7 +357,7 @@
 		(uuid "cdb64f2e-986a-4a93-86d8-72a0e8e0961e")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IC_QFN32.step"
+	(model "${KICAD_USER_3DMOD}/IC_QFN32.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -217,7 +217,7 @@
 		(uuid "618fa52a-c68d-491f-accc-c6a2454811fc")
 	)
 	(pad "1" thru_hole circle
-		(at 1.5 0)
+		(at -1.5 0)
 		(size 0.9 0.9)
 		(drill 0.55)
 		(layers "*.Cu" "*.Mask")
@@ -235,7 +235,7 @@
 		(uuid "ab8dc4ca-632d-4c55-a190-168217b0e339")
 	)
 	(pad "3" thru_hole circle
-		(at -1.5 0)
+		(at 1.5 0)
 		(size 0.9 0.9)
 		(drill 0.55)
 		(layers "*.Cu" "*.Mask")
@@ -244,4 +244,16 @@
 		(uuid "fb1d1b27-7965-4391-a083-0acc34f015ca")
 	)
 	(embedded_fonts no)
+
+	(model "${KICAD_USER_3DMOD}/JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal.step"
+		(offset
+			(xyz -1.5 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

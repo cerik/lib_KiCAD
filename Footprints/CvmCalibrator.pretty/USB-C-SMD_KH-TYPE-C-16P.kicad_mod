@@ -416,7 +416,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/CONN_USBC_16P.step"
+	(model "${KICAD_USER_3DMOD}/CONN_USBC_16P.step"
 		(offset
 			(xyz 0 0 0)
 		)

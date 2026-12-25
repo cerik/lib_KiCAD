@@ -575,7 +575,7 @@
 		(uuid "4b589d8b-259b-4098-b276-b41b948b95d8")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/RELAY_HF46F.step"
+	(model "${KICAD_USER_3DMOD}/RELAY_HF46F.step"
 		(offset
 			(xyz 0 0 0)
 		)

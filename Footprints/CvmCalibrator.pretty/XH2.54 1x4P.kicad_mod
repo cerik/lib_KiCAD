@@ -1,0 +1,219 @@
+(footprint "XH2.54 1x4P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J2"
+		(at 13.187844 1.921691 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "df41e0b2-3b7c-4dda-b653-1e21a89bd1bb")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Value" "CON2"
+		(at 11.353084 1.119655 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "bbee49fb-6adc-4e70-ab5b-a146b2aa90cd")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88f13dd5-d17d-407d-9c98-021be4669197")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d2b2843-f189-45df-bca5-0b32c687578f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "*XH2.54 1x2P*")
+	(sheetname "/")
+	(sheetfile "Calib_I_ref.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.25 3.5)
+		(end -6.25 -2.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72c2e36d-fbf3-4fb6-ba7b-ce538b7924c9")
+	)
+	(fp_line
+		(start -1.71 -2.4)
+		(end -6.25 -2.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9fa2f209-574f-4ebe-a7f9-6dc8e948ef83")
+	)
+	(fp_line
+		(start -1.71 -1.328)
+		(end -1.71 -2.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1cccebf3-a8ca-4361-9210-4afdf126ec47")
+	)
+	(fp_line
+		(start 1.71 -1.328)
+		(end -1.71 -1.328)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00025651-497c-4ecb-bdc7-ffb55ab1df95")
+	)
+	(fp_line
+		(start 1.71 -1.328)
+		(end 1.71 -2.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2638533f-93d4-4672-9820-6c202c67e955")
+	)
+	(fp_line
+		(start 6.25 -2.4)
+		(end 1.71 -2.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3feb67ac-d66a-44df-a9f0-90d1fd7e4565")
+	)
+	(fp_line
+		(start 6.25 3.5)
+		(end -6.25 3.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cf076b10-d70a-4171-b928-1f4c875ecf79")
+	)
+	(fp_line
+		(start 6.25 3.5)
+		(end 6.25 -2.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e2d183e4-d9ca-4917-9a7d-040a030d420c")
+	)
+	(pad "1" thru_hole rect
+		(at -3.81 0)
+		(size 1.524 1.524)
+		(drill 0.889)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "98b6eb6a-f97b-41e6-a867-32a9ffb704f8")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 0)
+		(size 1.524 1.524)
+		(drill 0.889)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "ac26b213-c9f2-4380-884b-bb705abba876")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.524 1.524)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 1.524 1.524)
+			)
+		)
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 0)
+		(size 1.524 1.524)
+		(drill 0.889)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "75b7338d-103b-4360-9364-c948b04d3b7d")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.524 1.524)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 1.524 1.524)
+			)
+		)
+	)
+	(pad "4" thru_hole circle
+		(at 3.81 0)
+		(size 1.524 1.524)
+		(drill 0.889)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "9f80fd8f-030a-46f6-86dc-23aefc06934c")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.524 1.524)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 1.524 1.524)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMOD}/JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal.step"
+		(offset
+			(xyz -3.81 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

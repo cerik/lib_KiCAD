@@ -170,7 +170,7 @@
 		(uuid "db36c3fe-ad06-47cf-ba6f-9d35343b162f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/LED_0603.step"
+	(model "${KICAD_USER_3DMOD}/LED_0603.step"
 		(offset
 			(xyz -1.27 0 0)
 		)
@@ -181,7 +181,7 @@
 			(xyz 0 0 0)
 		)
 	)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/LED_0603.step"
+	(model "${KICAD_USER_3DMOD}/LED_0603.step"
 		(offset
 			(xyz 1.27 0 0)
 		)

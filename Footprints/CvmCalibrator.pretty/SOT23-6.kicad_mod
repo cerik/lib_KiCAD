@@ -123,7 +123,7 @@
 		(uuid "129d795c-ab18-4264-9294-a078a7fb3805")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IC_SOT23-6.step"
+	(model "${KICAD_USER_3DMOD}/IC_SOT23-6.step"
 		(offset
 			(xyz 0 0 0)
 		)

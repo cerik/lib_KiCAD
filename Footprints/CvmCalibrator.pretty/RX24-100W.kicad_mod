@@ -199,7 +199,7 @@
 		(uuid "94082bf7-ef5a-481d-94b5-6745f9442326")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/POWER_RX24_100W_92x21x16.step"
+	(model "${KICAD_USER_3DMOD}/POWER_RX24_100W_92x21x16.step"
 		(offset
 			(xyz 0 0 0)
 		)

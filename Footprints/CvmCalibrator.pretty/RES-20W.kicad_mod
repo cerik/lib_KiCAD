@@ -156,7 +156,7 @@
 		(uuid "a058bb82-b54a-4a2e-86be-4f7ff9700b6f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/POWER_RES20W_20x12x15.step"
+	(model "${KICAD_USER_3DMOD}/POWER_RES20W_20x12x15.step"
 		(offset
 			(xyz 0 0 0)
 		)

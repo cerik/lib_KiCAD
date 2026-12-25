@@ -712,7 +712,7 @@
 		(uuid "b0566a55-2858-4bae-937c-d1908e3f66ce")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/SW_DIP_5P.step"
+	(model "${KICAD_USER_3DMOD}/SW_DIP_5P.step"
 		(offset
 			(xyz 0 0 0)
 		)

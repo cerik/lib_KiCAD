@@ -249,7 +249,7 @@
 		(uuid "9bef628a-7322-462a-8368-41c6147149ad")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/DIODE_SOD123.step"
+	(model "${KICAD_USER_3DMOD}/DIODE_SOD123.step"
 		(offset
 			(xyz 0 0 0)
 		)

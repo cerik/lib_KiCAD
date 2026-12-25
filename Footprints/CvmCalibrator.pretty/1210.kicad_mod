@@ -128,7 +128,7 @@
 		(uuid "b864d172-449f-44cb-ad36-6047b82c6c97")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/SMD_1210.step"
+	(model "${KICAD_USER_3DMOD}/SMD_1210.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -400,7 +400,7 @@
 		(uuid "c7996f82-b9d3-4dac-b785-9803d4213b7e")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/TRIMMER_3266W.step"
+	(model "${KICAD_USER_3DMOD}/TRIMMER_3266W.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -325,7 +325,7 @@
 		(uuid "6dc5f951-3802-497c-b1bd-173bfecb0234")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/CAP_330uF_D6p3.step"
+	(model "${KICAD_USER_3DMOD}/CAP_330uF_D6p3.step"
 		(offset
 			(xyz 0 0 0)
 		)

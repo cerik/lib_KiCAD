@@ -325,7 +325,7 @@
 		(uuid "0f09b68c-7e24-4fad-b5c0-635b08e53a3f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/DIODE_SMC.step"
+	(model "${KICAD_USER_3DMOD}/DIODE_SMC.step"
 		(offset
 			(xyz 0 0 0)
 		)

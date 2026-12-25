@@ -800,7 +800,7 @@
 		(uuid "2bb4503e-d9b5-4071-b812-fdfd0857b03a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IC_SOP8_EP.step"
+	(model "${KICAD_USER_3DMOD}/IC_SOP8_EP.step"
 		(offset
 			(xyz 0 0 0)
 		)

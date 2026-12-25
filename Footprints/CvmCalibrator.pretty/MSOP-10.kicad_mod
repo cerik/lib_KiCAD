@@ -178,7 +178,7 @@
 		(uuid "456d127c-c2e8-4e2b-8276-13f4022f7192")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IC_MSOP10.step"
+	(model "${KICAD_USER_3DMOD}/IC_MSOP10.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -336,7 +336,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/HDR_SIP12.step"
+	(model "${KICAD_USER_3DMOD}/HDR_SIP12.step"
 		(offset
 			(xyz 0 0 0)
 		)

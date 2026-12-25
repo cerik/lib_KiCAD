@@ -193,7 +193,7 @@
 		(uuid "77945b85-41c5-4a39-8ffb-48b71b1f6bad")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IC_UDFN3030.step"
+	(model "${KICAD_USER_3DMOD}/IC_UDFN3030.step"
 		(offset
 			(xyz 0 0 0)
 		)

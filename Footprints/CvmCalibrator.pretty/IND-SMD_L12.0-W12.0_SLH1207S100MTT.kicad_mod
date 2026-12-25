@@ -129,7 +129,7 @@
 		(uuid "906ae7b3-49a5-47db-b9fa-90f9f84707a7")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IND_CDRH127.step"
+	(model "${KICAD_USER_3DMOD}/IND_CDRH127.step"
 		(offset
 			(xyz 0 0 0)
 		)

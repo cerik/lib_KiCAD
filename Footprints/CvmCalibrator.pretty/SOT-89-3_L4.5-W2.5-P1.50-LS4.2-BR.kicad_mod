@@ -162,7 +162,7 @@
 		(uuid "84e73511-a005-48bf-a53a-02275dd2619f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/IC_SOT89.step"
+	(model "${KICAD_USER_3DMOD}/IC_SOT89.step"
 		(offset
 			(xyz 0 0 0)
 		)

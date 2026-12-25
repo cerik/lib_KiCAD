@@ -150,7 +150,7 @@
 		(uuid "9f7c0801-1718-4c10-ab2e-1e636700beed")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/HDR_SIP5.step"
+	(model "${KICAD_USER_3DMOD}/HDR_SIP5.step"
 		(offset
 			(xyz 0 0 0)
 		)

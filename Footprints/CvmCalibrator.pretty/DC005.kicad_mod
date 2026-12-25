@@ -131,7 +131,7 @@
 		(uuid "46aba158-eb24-4864-9a4a-825cc7d3cee6")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMOD}/CvmCalibrator/CONN_DC005.step"
+	(model "${KICAD_USER_3DMOD}/CONN_DC005.step"
 		(offset
 			(xyz 0 0 0)
 		)
