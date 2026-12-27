@@ -183,6 +183,16 @@
 			)
 		)
 	)
+	(fp_rect
+		(start -1.687 -1.647)
+		(end 6.7778 3.002)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/HDR_SIP3.step"
 		(offset

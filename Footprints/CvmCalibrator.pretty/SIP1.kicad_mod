@@ -101,6 +101,16 @@
 		(remove_unused_layers no)
 		(uuid "0dc856fc-89a3-4a89-a00b-a3b0f074474d")
 	)
+	(fp_rect
+		(start -1.647 -1.647)
+		(end 1.647 1.647)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/TP_MHDR1.step"
 		(offset

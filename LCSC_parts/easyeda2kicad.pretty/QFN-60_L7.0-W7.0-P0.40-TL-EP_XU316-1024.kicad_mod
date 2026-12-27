@@ -564,6 +564,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c9d1fc55-d134-4a60-9b7b-2a4e96152cc6")
 	)
+	(fp_rect
+		(start -4.765 -4.15)
+		(end 4.15 4.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/QFN-60_L7.0-W7.0-P0.40-TL-EP_XU316-1024.step"
 		(offset

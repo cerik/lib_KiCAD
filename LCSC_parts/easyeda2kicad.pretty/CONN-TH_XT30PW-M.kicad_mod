@@ -439,6 +439,16 @@
 		(remove_unused_layers no)
 		(uuid "011798dd-35b7-4b8c-a5c8-59fc4d145f8c")
 	)
+	(fp_rect
+		(start -7.025 -6.82)
+		(end 7.025 8.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/CONN-AMASS_TH_XT30PW-M.step"
 		(offset

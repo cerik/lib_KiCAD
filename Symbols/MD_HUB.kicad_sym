@@ -658,7 +658,7 @@
 			)
 		)
 		(symbol "pad-2_1_1"
-			(pin unspecified line
+			(pin passive line
 				(at 2.54 1.27 180)
 				(length 2.54)
 				(name "1"
@@ -676,7 +676,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 2.54 -1.27 180)
 				(length 2.54)
 				(name "2"

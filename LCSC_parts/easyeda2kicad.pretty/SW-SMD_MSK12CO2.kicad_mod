@@ -272,6 +272,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "195f60e3-502f-4a18-8e3a-26c7f3ea4ea4")
 	)
+	(fp_rect
+		(start -3.545 -2.45)
+		(end 3.545 3.725)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/SW-SMD_MSK12CO2.step"
 		(offset

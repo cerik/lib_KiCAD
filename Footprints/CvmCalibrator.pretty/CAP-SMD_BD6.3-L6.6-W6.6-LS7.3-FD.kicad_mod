@@ -324,6 +324,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "6dc5f951-3802-497c-b1bd-173bfecb0234")
 	)
+	(fp_rect
+		(start -4.67 -3.7023)
+		(end 4.67 3.7019)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/CAP_330uF_D6p3.step"
 		(offset

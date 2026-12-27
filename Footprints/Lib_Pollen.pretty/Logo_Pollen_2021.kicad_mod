@@ -1616,4 +1616,15 @@
       (xy -4.416781 1.978847)
       (xy -4.32641 1.979961)
     ) (layer "F.SilkS") (width 0.01) (fill solid) (tstamp f78e02cd-9600-4173-be8d-67e530b5d19f))
+	(fp_rect
+		(start -9.1693 0.9727)
+		(end 9.0536 4.1285)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+
 )

@@ -128,6 +128,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "906ae7b3-49a5-47db-b9fa-90f9f84707a7")
 	)
+	(fp_rect
+		(start -8.215 -6.473)
+		(end 8.215 6.473)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/IND_CDRH127.step"
 		(offset

@@ -23,4 +23,15 @@
   (fp_arc (start 0.759013 0.7) (mid 0.574384 0.3) (end 0.759013 -0.1) (layer "F.SilkS") (width 0.2) (tstamp 8e5084ec-1fca-48ac-8705-a5dabd3d0f5d))
   (fp_arc (start -0.825616 0.7) (mid -0.640987 1.1) (end -0.825616 1.5) (layer "F.SilkS") (width 0.2) (tstamp c872e123-b46c-4cdb-81c2-b9d43ab6948d))
   (fp_arc (start -0.840987 0.7) (mid -1.025616 0.3) (end -0.840987 -0.1) (layer "F.SilkS") (width 0.2) (tstamp d17f05e8-31c5-41eb-99f1-89fe19c8bfa6))
+	(fp_rect
+		(start -2.95 -2.55)
+		(end 2.85 2.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+
 )

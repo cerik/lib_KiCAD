@@ -574,6 +574,16 @@
 		(thermal_bridge_angle 90)
 		(uuid "4b589d8b-259b-4098-b276-b41b948b95d8")
 	)
+	(fp_rect
+		(start -10.6766 -3.9765)
+		(end 10.5775 4.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/RELAY_HF46F.step"
 		(offset

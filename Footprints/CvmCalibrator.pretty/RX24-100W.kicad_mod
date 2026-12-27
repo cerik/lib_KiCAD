@@ -198,6 +198,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "94082bf7-ef5a-481d-94b5-6745f9442326")
 	)
+	(fp_rect
+		(start -46.426 -7.8954)
+		(end 46.426 13.9094)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/POWER_RX24_100W_92x21x16.step"
 		(offset

@@ -119,6 +119,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "141164f2-c55e-4ffc-8e8f-9feb2becbfc2")
 	)
+	(fp_rect
+		(start -1.9366 -1.8477)
+		(end 6.9404 1.8426)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/DIODE_SMB.step"
 		(offset

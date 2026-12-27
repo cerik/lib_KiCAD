@@ -169,6 +169,16 @@
 		(thermal_bridge_angle 90)
 		(uuid "db36c3fe-ad06-47cf-ba6f-9d35343b162f")
 	)
+	(fp_rect
+		(start -3.797 -4.297)
+		(end 1.257 6.957)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/LED_0603.step"
 		(offset

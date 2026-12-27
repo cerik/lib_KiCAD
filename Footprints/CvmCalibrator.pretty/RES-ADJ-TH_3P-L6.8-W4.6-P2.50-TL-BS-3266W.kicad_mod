@@ -399,6 +399,16 @@
 		(thermal_bridge_angle 90)
 		(uuid "c7996f82-b9d3-4dac-b785-9803d4213b7e")
 	)
+	(fp_rect
+		(start -3.947 -6.2767)
+		(end 1.3771 1.2772)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/TRIMMER_3266W.step"
 		(offset

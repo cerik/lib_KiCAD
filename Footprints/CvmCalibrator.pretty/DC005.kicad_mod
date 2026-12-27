@@ -130,6 +130,16 @@
 		(remove_unused_layers no)
 		(uuid "46aba158-eb24-4864-9a4a-825cc7d3cee6")
 	)
+	(fp_rect
+		(start -4.6907 -7.312)
+		(end 5.6602 7.8389)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/CONN_DC005.step"
 		(offset

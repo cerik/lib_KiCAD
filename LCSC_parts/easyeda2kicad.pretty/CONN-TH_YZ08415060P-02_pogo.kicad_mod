@@ -92,6 +92,16 @@
 		(remove_unused_layers no)
 		(uuid "adb111ac-0c87-4ff8-adb5-be062cf301f2")
 	)
+	(fp_rect
+		(start -1.875 -1.875)
+		(end 1.875 1.875)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_LIB}/LCSC_parts/easyeda2kicad.3dshapes/CONN-TH_YZ08415060P-02.step"
 		(offset

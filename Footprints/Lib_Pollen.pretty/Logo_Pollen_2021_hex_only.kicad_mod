@@ -204,5 +204,15 @@
 			)
 		)
 	)
+	(fp_rect
+		(start -1.4004 -0.3134)
+		(end 1.408 2.8424)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 )

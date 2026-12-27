@@ -711,6 +711,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b0566a55-2858-4bae-937c-d1908e3f66ce")
 	)
+	(fp_rect
+		(start -4.301 -4.822)
+		(end 4.301 4.822)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/SW_DIP_5P.step"
 		(offset

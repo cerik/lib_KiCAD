@@ -27,4 +27,15 @@
     (options (clearance outline) (anchor rect))
     (primitives
     ) (tstamp d99a738f-d5f9-4ee5-9b1e-0b659f694d8b))
+	(fp_rect
+		(start -0.7 -0.4)
+		(end 0.7 0.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+
 )

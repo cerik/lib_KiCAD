@@ -29,6 +29,16 @@
 	(pad 5 smd rect (at -5.35 -2.99 0.00) (size 1.800 3.700) (layers F.Cu F.Paste F.Mask))
 	(pad 6 smd rect (at 5.35 -2.99 0.00) (size 1.800 3.700) (layers F.Cu F.Paste F.Mask))
 	(fp_circle (center 5.95 4.11) (end 5.98 4.11) (layer F.Fab) (width 0.06))
+	(fp_rect
+		(start -6.5 -5.09)
+		(end 6.5 4.99)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-SMD_PH2.00-WS-4P.wrl"
 		(offset (xyz 0.000 0.050 -0.000))
 		(scale (xyz 1 1 1))

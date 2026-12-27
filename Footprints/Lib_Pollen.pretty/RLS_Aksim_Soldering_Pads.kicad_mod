@@ -29,4 +29,15 @@
   (pad "4" thru_hole oval (at 5.625 0) (size 1.5 1.5) (drill 0.8) (property pad_prop_castellated) (layers "*.Cu" "*.Mask") (tstamp b882944a-5473-4cb5-92f3-c6594bb94e8d))
   (pad "5" thru_hole oval (at 7.5 0) (size 1.5 1.5) (drill 0.8) (property pad_prop_castellated) (layers "*.Cu" "*.Mask") (tstamp 649f7a5d-0332-4979-970c-97cd38d59cbf))
   (pad "6" thru_hole oval (at 9.375 0) (size 1.5 1.5) (drill 0.8) (property pad_prop_castellated) (layers "*.Cu" "*.Mask") (tstamp 0a50c617-8ce4-4ee9-8e42-e4ea6524a7af))
+	(fp_rect
+		(start -1 -1)
+		(end 10.375 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+
 )

@@ -58,6 +58,16 @@
 	(fp_circle (center -2.50 -2.50) (end -2.47 -2.50) (layer F.Fab) (width 0.06))
 	(fp_circle (center -2.80 -1.75) (end -2.73 -1.75) (layer Cmts.User) (width 0.15))
 	(fp_circle (center -3.04 -1.75) (end -2.97 -1.75) (layer F.SilkS) (width 0.15))
+	(fp_rect
+		(start -3.435 -2.99)
+		(end 2.99 2.99)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/HVQFN-32_L5.0-W5.0-H1.0-P0.50.step"
 			(offset
 				(xyz 0 0 0)

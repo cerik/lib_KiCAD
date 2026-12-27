@@ -277,5 +277,15 @@
 		(remove_unused_layers no)
 		(uuid "18017cb7-f898-40cb-8352-7ed59240a98a")
 	)
+	(fp_rect
+		(start -26.325 -28.825)
+		(end 26.325 28.825)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 )

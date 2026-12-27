@@ -164,6 +164,16 @@
 			)
 		)
 	)
+	(fp_rect
+		(start -6.627 -2.777)
+		(end 1.547 3.877)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal.step"
 		(offset

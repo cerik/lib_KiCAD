@@ -184,6 +184,16 @@
 		(thermal_bridge_angle 90)
 		(uuid "c7dc7311-9102-478c-863e-ef519b47575c")
 	)
+	(fp_rect
+		(start -6.177 -5.477)
+		(end 6.177 1.277)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/DCDC_B0524S.step"
 		(offset

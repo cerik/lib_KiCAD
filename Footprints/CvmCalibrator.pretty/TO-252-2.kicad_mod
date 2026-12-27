@@ -184,6 +184,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "433afec1-28ee-4ff5-9674-75d6ef50b9e1")
 	)
+	(fp_rect
+		(start -1.5878 -11.8941)
+		(end 6.3122 1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/IC_TO252.step"
 		(offset

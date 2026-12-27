@@ -161,6 +161,16 @@
 		(solder_mask_margin 0.0508)
 		(uuid "84e73511-a005-48bf-a53a-02275dd2619f")
 	)
+	(fp_rect
+		(start -3.4829 -2.6525)
+		(end 2.3939 2.6523)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/IC_SOT89.step"
 		(offset

@@ -238,6 +238,16 @@
 		(thermal_bridge_angle 90)
 		(uuid "a57b3404-130f-495c-bc1e-dddbdf0e1f5c")
 	)
+	(fp_rect
+		(start -13.6104 -13.677)
+		(end 13.6104 3.277)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/TERMINAL_KDR_3.81_6P.step"
 		(offset

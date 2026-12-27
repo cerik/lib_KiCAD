@@ -243,6 +243,16 @@
 		(thermal_bridge_angle 90)
 		(uuid "fb1d1b27-7965-4391-a083-0acc34f015ca")
 	)
+	(fp_rect
+		(start -3.425 -2.3789)
+		(end 3.425 1.577)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 
 	(model "${KICAD_USER_3DMOD}/JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal.step"

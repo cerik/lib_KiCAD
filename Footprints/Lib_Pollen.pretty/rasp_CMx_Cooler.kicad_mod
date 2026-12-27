@@ -122,6 +122,16 @@
 			)
 		)
 	)
+	(fp_rect
+		(start -25.3 -17.8)
+		(end 25.3 17.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/rasp_Cooler_RPI_CMx.step"
 		(offset

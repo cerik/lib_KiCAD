@@ -137,6 +137,16 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b1b4e44a-afe4-459f-98ac-388a8dc005ae")
 	)
+	(fp_rect
+		(start -1.774 -1.139)
+		(end 2.3328 1.139)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/LED_0603.step"
 		(offset

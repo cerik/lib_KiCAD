@@ -158,5 +158,15 @@
 		(layer "F.SilkS")
 		(uuid "63eb8b8e-c912-47f4-a6ff-caad95d38db0")
 	)
+	(fp_rect
+		(start -2.7355 -1.0441)
+		(end 2.732 1.0655)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 )

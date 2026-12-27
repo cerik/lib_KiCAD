@@ -155,6 +155,16 @@
 		(thermal_bridge_angle 90)
 		(uuid "a058bb82-b54a-4a2e-86be-4f7ff9700b6f")
 	)
+	(fp_rect
+		(start -0.383 -12.377)
+		(end 20.371 0.377)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/POWER_RES20W_20x12x15.step"
 		(offset

@@ -799,6 +799,16 @@
 		)
 		(uuid "2bb4503e-d9b5-4071-b812-fdfd0857b03a")
 	)
+	(fp_rect
+		(start -3.2016 -3.9224)
+		(end 2.8524 4.6141)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/IC_SOP8_EP.step"
 		(offset

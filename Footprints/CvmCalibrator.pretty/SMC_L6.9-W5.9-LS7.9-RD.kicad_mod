@@ -324,6 +324,16 @@
 		(solder_paste_margin 0.0508)
 		(uuid "0f09b68c-7e24-4fad-b5c0-635b08e53a3f")
 	)
+	(fp_rect
+		(start -5.2863 -3.3524)
+		(end 5.2863 3.3524)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMOD}/DIODE_SMC.step"
 		(offset

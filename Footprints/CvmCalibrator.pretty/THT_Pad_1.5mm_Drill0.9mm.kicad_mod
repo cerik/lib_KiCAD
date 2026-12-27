@@ -56,5 +56,15 @@
 		(thermal_bridge_angle 90)
 		(uuid "4e41d2f6-4496-46b6-b300-1e165ddf85c9")
 	)
+	(fp_rect
+		(start -1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 	(embedded_fonts no)
 )
