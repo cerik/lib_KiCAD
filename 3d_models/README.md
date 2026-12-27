@@ -1,4 +1,9 @@
-# CvmCalibrator 3D model library
+# Shared 3D models
+
+> Organization: 3D models are stored flat in this folder by model/part name
+> (no project-named subfolders). Imported EasyEDA/LCSC shapes are kept in
+> `LCSC_parts/`. The notes below document the original CvmCalibrator models,
+> which now live directly in this folder alongside the other boards' models.
 
 Parametric, mechanically simplified STEP models for the two `CvmCalibrator` boards:
 
@@ -88,7 +93,7 @@ KICAD_USER_LIB   = E:/Work/Microduck_github/microduck-3Board/lib_KiCAD
 Board footprints reference:
 
 ```text
-${KICAD_USER_3DMOD}/CvmCalibrator/<model>.step
+${KICAD_USER_3DMOD}/<model>.step
 ```
 
 The generated STEP assembly files (`*_board.step`) include the board, pads, tracks, zones and all
